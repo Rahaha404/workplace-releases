@@ -1,12 +1,12 @@
 # Workplace Desktop
 
-**Satu aplikasi Windows buat semua akunmu.** Muse, Claude, ChatGPT, Gemini, WhatsApp, Telegram, sosmed, Drive, sampai URL custom — semua dalam satu jendela, tinggal klik buat pindah akun, sesi tetap login. Nggak perlu lagi login-logout atau buka banyak browser.
+**Satu aplikasi Windows buat semua akunmu.** Muse, Claude, ChatGPT, Gemini, WhatsApp, Telegram, sosmed, Drive, sampai URL kustom — semua dalam satu jendela, tinggal klik buat pindah akun, sesi tetap login. Nggak perlu lagi login-logout atau buka banyak browser.
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.24.9/Workplace-Desktop-1.24.9.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.9/Workplace-Desktop-1.26.9.exe)
 
-Versi terbaru: **v1.24.9** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi slotnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.9** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -15,29 +15,29 @@ Versi terbaru: **v1.24.9** · Gratis dipakai selamanya, tanpa kartu, tanpa batas
 | Fitur | Gratis | Pro |
 |---|---|---|
 | Slot akun | sampai 5 | sampai 30 |
-| Grid (banyak akun sekaligus) | sampai 2 | sampai 8 |
+| Tampilan Kotak bersesi (1–4 tampilan sama lebar per sesi) | 1 sesi × 2 tampilan | 4 sesi × 4 tampilan |
 | Kategori akun | dasar | ✅ |
-| Semua jenis slot web (AI, sosmed, URL custom) | ✅ | ✅ |
+| Semua jenis akun web (AI, sosmed, URL kustom) | ✅ | ✅ |
 | Ruang Tim + Ayo Kerja (tim AI 5 tahap) | — | ✅ |
-| Monitor Token Muse | — | ✅ |
-| Broadcast ke banyak akun | — | ✅ |
+| Pantau Token Muse | — | ✅ |
+| Kirim Massal ke banyak akun | — | ✅ |
 | Stok Konten + Daftar Skill | — | ✅ |
-| Brankas API Key (terenkripsi lokal) | — | ✅ |
-| Proxy per akun + Cek IP | — | ✅ |
-| Tema custom | — | ✅ |
+| Brankas Kunci API (terenkripsi lokal) | — | ✅ |
+| Proksi per Akun + Periksa IP | — | ✅ |
+| Tema kustom | — | ✅ |
 | Update otomatis | ✅ | ✅ |
 
 ## Harga Pro
 
-~~Rp249.000~~ **Rp99.000 sekali bayar, bukan langganan.** Pro berlaku selamanya untuk **1 PC**. Harga bisa berubah sewaktu-waktu.
+Harga normal ~~Rp249.000~~, **harga promo Rp99.000 sekali bayar, bukan langganan.** Pro berlaku selamanya untuk **1 komputer**. Harga bisa berubah sewaktu-waktu.
 
-## Cara upgrade ke Pro
+## Cara Meningkatkan ke Pro
 
 1. Download dan install Workplace, lalu buka aplikasinya.
-2. Klik menu **Upgrade Pro** di dalam aplikasi.
-3. Scan QRIS **Rp99.000** yang tampil di layar Upgrade.
-4. Klik tombol **WhatsApp** atau **Telegram** di layar itu — template pesan dan ID perangkatmu sudah terisi otomatis, tinggal lengkapi nama dan lampirkan bukti bayar.
-5. Kamu menerima **kode aktivasi** yang terkunci ke PC kamu. Tempel kodenya di layar Upgrade, klik **Aktifkan**, selesai.
+2. Klik menu **Peningkatan Pro** di dalam aplikasi.
+3. Pindai QRIS **Rp99.000** yang tampil di layar Tingkatkan ke Pro.
+4. Klik tombol **WhatsApp** atau **Telegram** di layar itu — template pesan dan ID perangkatmu sudah terisi otomatis, tinggal lengkapi nama dan lampirkan bukti pembayaran.
+5. Kamu menerima **kode aktivasi** yang terkunci ke PC kamu. Tempel kodenya di layar Tingkatkan ke Pro, klik **Aktifkan**, selesai.
 
 Kontak penjual:
 - WhatsApp: [chat penjual](https://wa.me/6289518525079)
@@ -45,17 +45,17 @@ Kontak penjual:
 
 ## Kebijakan lisensi
 
-- **1 lisensi = 1 PC.** Kode aktivasi terkunci ke ID perangkat, tidak bisa dipakai di PC lain.
-- **Ganti PC gratis 1 kali** (misalnya PC hilang atau rusak): install Workplace di PC baru, kirim template dari layar Upgrade dengan jenis "Ganti PC". Ganti PC berikutnya adalah pembelian lisensi baru.
-- Slot dan login harus login ulang di PC baru, kecuali kamu punya file backup/sync Workplace.
+- **1 lisensi = 1 komputer.** Kode aktivasi terkunci ke ID perangkat, tidak bisa dipakai di PC lain.
+- **Ganti komputer gratis 1 kali** (misalnya PC hilang atau rusak): install Workplace di PC baru, kirim template dari layar Peningkatan dengan jenis "Ganti komputer". Ganti komputer berikutnya adalah pembelian lisensi baru.
+- Akun dan login harus login ulang di PC baru, kecuali kamu punya file backup/sinkronisasi Workplace.
 
 ## Tanya jawab
 
 **Ini langganan?**
-Bukan. Sekali bayar Rp99.000, Pro selamanya di 1 PC itu.
+Bukan. Sekali bayar Rp99.000, Pro selamanya di 1 komputer itu.
 
 **Gratisnya beneran gratis?**
-Iya. Tanpa kartu, tanpa batas waktu. Upgrade hanya kalau kamu butuh fitur Pro.
+Iya. Tanpa kartu, tanpa batas waktu. Peningkatan hanya kalau kamu butuh fitur Pro.
 
 **Data dan sesi login saya aman?**
 Sesi login tersimpan lokal di PC kamu sendiri, tidak dikirim ke server penjual. Workplace tidak mengirim data pengguna ke mana pun.
@@ -63,18 +63,18 @@ Sesi login tersimpan lokal di PC kamu sendiri, tidak dikirim ke server penjual. 
 **Update-nya bagaimana?**
 Aplikasi mengecek update sendiri saat dibuka dan berkala saat berjalan. Kalau ada versi baru, muncul banner "Pembaruan siap dipasang" — klik **Restart & pasang**. Data dan login tetap aman.
 
-**Monitor Token bisa membaca akun apa saja?**
-Monitor Token khusus membaca kuota akun **Muse** versi web. Akun AI lain dan sosmed tetap bisa login dan dipakai, tapi kuotanya tidak dibaca.
+**Pantau Token bisa membaca akun apa saja?**
+Pantau Token khusus membaca kuota akun **Muse** versi web. Akun AI lain dan sosmed tetap bisa login dan dipakai, tapi kuotanya tidak dibaca.
 
-**Proxy per akun itu VPN?**
-Bukan. Workplace tidak menyediakan atau menjual proxy — kamu membawa proxy sendiri (host, port, username, password dari penyedia proxy pilihanmu), dan hanya slot itu yang lewat proxy tersebut. Ada tombol **Tes koneksi & Cek IP** buat memastikan IP yang terlihat sudah benar. Pakai proxy yang stabil; IP yang sering berubah bisa memicu checkpoint di akunmu.
+**Proksi per akun itu VPN?**
+Bukan. Workplace tidak menyediakan atau menjual proksi — kamu membawa proksi sendiri (host, port, username, password dari penyedia proksi pilihanmu), dan hanya akun itu yang lewat proksi tersebut. Ada tombol **Tes koneksi & Periksa IP** buat memastikan IP yang terlihat sudah benar. Pakai proksi yang stabil; IP yang sering berubah bisa memicu checkpoint di akunmu.
 
 **Login sosmed di Workplace aman?**
-Login sosmed lewat browser tertanam kadang dianggap aktivitas mencurigakan oleh platformnya dan bisa memicu checkpoint atau kunci akun. Workplace menampilkan peringatan sebelum kamu menambahkan slot sosmed. Siapkan akun yang bisa verifikasi lewat aplikasi resmi, dan jangan gonta-ganti banyak akun terlalu cepat.
+Login sosmed lewat browser tertanam kadang dianggap aktivitas mencurigakan oleh platformnya dan bisa memicu checkpoint atau kunci akun. Workplace menampilkan peringatan sebelum kamu menambahkan akun sosmed. Siapkan akun yang bisa verifikasi lewat aplikasi resmi, dan jangan gonta-ganti banyak akun terlalu cepat.
 
 **Kode aktivasi saya bisa dipakai orang lain?**
 Tidak bisa. Kode terkunci ke ID perangkat PC kamu dan ditolak di PC lain.
 
 ---
 
-Workplace Desktop untuk Windows. Download gratis di atas, upgrade Pro kapan pun kamu siap.
+Workplace Desktop untuk Windows. Download gratis di atas, peningkatan Pro kapan pun kamu siap.
