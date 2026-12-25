@@ -4,19 +4,23 @@
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.15/Workplace-Desktop-1.26.15.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.16/Workplace-Desktop-1.26.16.exe)
 
-Versi terbaru: **v1.26.15** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.16** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
 ## 📱 Workplace HP (Android)
 
-Pantau pekerjaan, terima notifikasi, dan buka akun Muse dari HP. Komputer harus menyala dengan Workplace terbuka untuk status dan notifikasi; akun yang sudah masuk di HP tetap bisa dibuka.
+Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.5.8 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.15/Workplace-Pemantauan-0.5.8.apk)
+### [Download Workplace HP 0.6.0 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.16/Workplace-Pemantauan-0.6.0.apk)
 
-Pasang berkas APK-nya; versi lama cukup dipasang menimpa, pasangan dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**. Pasangkan dari Workplace di komputer: Pengaturan → HP → Buat kode pemasangan, lalu tempel kodenya di aplikasi HP.
+Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
+
+**Sinkron data PC ↔ HP:** daftar akun, kategori, urutan, nama panggilan, dan tampilan bisa disamakan lewat berkas sinkron terenkripsi kata sandi pilihanmu. Di komputer: Pengaturan → Sinkron dengan HP → Ekspor berkas sinkron, pindahkan berkasnya sendiri (misalnya lewat Google Drive atau kabel), lalu impor di HP. Sebaliknya juga bisa, dengan pratinjau sebelum diterapkan. Sesi masuk, kata sandi akun, kunci API, proksi, dan lisensi tidak ikut — masuk tetap sekali per akun di tiap perangkat. Sinkron hanya saat kamu menekan tombol, bukan real-time; komputer dan HP tidak perlu menyala bersamaan.
+
+Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa batas. Akun yang sudah ada tetap bisa dibuka.
 
 ## Gratis vs Pro
 
