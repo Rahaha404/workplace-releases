@@ -4,9 +4,9 @@
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.25/Workplace-Desktop-1.26.25.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.48/Workplace-Desktop-1.26.48.exe)
 
-Versi terbaru: **v1.26.25** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.48** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -14,7 +14,7 @@ Versi terbaru: **v1.26.25** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.6.7 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.25/Workplace-Pemantauan-0.6.7.apk)
+### [Download Workplace HP 0.6.11 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.48/Workplace-Pemantauan-0.6.11.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
 
@@ -29,7 +29,7 @@ Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa ba
 | Fitur | Gratis | Pro |
 |---|---|---|
 | Slot akun | sampai 5 | sampai 30 |
-| Tampilan Kotak bersesi (1–4 tampilan sama lebar per sesi) | 1 sesi × 2 tampilan | 4 sesi × 4 tampilan |
+| Tampilan Kotak bersesi (1–4 tampilan sama lebar per sesi) | 1 sesi × 2 tampilan | maks 8 sesi × 4 tampilan |
 | Kategori akun | dasar | ✅ |
 | Semua jenis akun web (AI, sosmed, URL kustom) | ✅ | ✅ |
 | Ruang Tim + Ayo Kerja (tim AI 5 tahap) | — | ✅ |
