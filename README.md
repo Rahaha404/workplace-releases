@@ -4,9 +4,9 @@
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.13/Workplace-Desktop-1.26.13.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.14/Workplace-Desktop-1.26.14.exe)
 
-Versi terbaru: **v1.26.13** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.14** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -14,7 +14,7 @@ Versi terbaru: **v1.26.13** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Pantau pekerjaan, terima notifikasi, dan buka akun Muse dari HP. Komputer harus menyala dengan Workplace terbuka untuk status dan notifikasi; akun yang sudah masuk di HP tetap bisa dibuka.
 
-### [Download Workplace HP 0.5.5 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.13/Workplace-Pemantauan-0.5.5.apk)
+### [Download Workplace HP 0.5.7 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.14/Workplace-Pemantauan-0.5.7.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, pasangan dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**. Pasangkan dari Workplace di komputer: Pengaturan → HP → Buat kode pemasangan, lalu tempel kodenya di aplikasi HP.
 
