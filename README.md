@@ -4,9 +4,9 @@
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.23/Workplace-Desktop-1.26.23.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.25/Workplace-Desktop-1.26.25.exe)
 
-Versi terbaru: **v1.26.23** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.25** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -14,11 +14,13 @@ Versi terbaru: **v1.26.23** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.6.5 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.23/Workplace-Pemantauan-0.6.5.apk)
+### [Download Workplace HP 0.6.7 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.25/Workplace-Pemantauan-0.6.7.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
 
-**Sinkron data PC ↔ HP:** daftar akun, kategori, urutan, nama panggilan, dan tampilan bisa disamakan lewat berkas sinkron terenkripsi kata sandi pilihanmu. Di komputer: Pengaturan → Sinkron dengan HP → Ekspor berkas sinkron, pindahkan berkasnya sendiri (misalnya lewat Google Drive atau kabel), lalu impor di HP. Sebaliknya juga bisa, dengan pratinjau sebelum diterapkan. Sesi masuk, kata sandi akun, kunci API, proksi, dan lisensi tidak ikut — masuk tetap sekali per akun di tiap perangkat. Sinkron hanya saat kamu menekan tombol, bukan real-time; komputer dan HP tidak perlu menyala bersamaan.
+**Sinkron data PC ↔ HP otomatis:** sekali buat kode sinkron di komputer, masukkan kode yang sama di HP. Sesudah itu daftar akun, kategori, urutan, nama panggilan, dan tampilan tersinkron sendiri dua arah; komputer dan HP tidak perlu menyala bersamaan. Sesi masuk, kata sandi akun, kunci API, proksi, dan lisensi tidak ikut — masuk tetap sekali per akun di tiap perangkat.
+
+Di HP, semua layar bagiannya bisa dilipat dan daftar akun dipisah per kategori.
 
 Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa batas. Akun yang sudah ada tetap bisa dibuka.
 
