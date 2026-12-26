@@ -4,9 +4,9 @@
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.66/Workplace-Desktop-1.26.66.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.67/Workplace-Desktop-1.26.67.exe)
 
-Versi terbaru: **v1.26.66** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.67** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -14,7 +14,7 @@ Versi terbaru: **v1.26.66** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.6.13 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.66/Workplace-Pemantauan-0.6.13.apk)
+### [Download Workplace HP 0.6.13 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.67/Workplace-Pemantauan-0.6.13.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
 
