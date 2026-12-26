@@ -4,9 +4,9 @@
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.55/Workplace-Desktop-1.26.55.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.61/Workplace-Desktop-1.26.61.exe)
 
-Versi terbaru: **v1.26.55** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.61** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -14,7 +14,7 @@ Versi terbaru: **v1.26.55** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.6.12 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.55/Workplace-Pemantauan-0.6.12.apk)
+### [Download Workplace HP 0.6.13 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.61/Workplace-Pemantauan-0.6.13.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
 
@@ -29,7 +29,7 @@ Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa ba
 | Fitur | Gratis | Pro |
 |---|---|---|
 | Slot akun | sampai 5 | sampai 30 |
-| Tampilan Kotak bersesi (1–4 tampilan sama lebar per sesi) | 1 sesi × 2 tampilan | maks 8 sesi × 4 tampilan |
+| Tampilan Kotak bersesi (1–4 tampilan sama lebar per sesi) | 1 sesi × 3 tampilan | maks 8 sesi × 4 tampilan |
 | Kategori akun | dasar | ✅ |
 | Semua jenis akun web (AI, sosmed, URL kustom) | ✅ | ✅ |
 | Ruang Tim + Ayo Kerja (tim AI 5 tahap) | — | ✅ |
@@ -43,13 +43,13 @@ Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa ba
 
 ## Harga Pro
 
-Harga normal ~~Rp249.000~~, **harga promo Rp99.000 sekali bayar, bukan langganan.** Pro berlaku selamanya untuk **1 komputer**. Harga bisa berubah sewaktu-waktu.
+Harga normal ~~Rp249.000~~, **harga promo Rp49.000 sekali bayar, bukan langganan.** Pro berlaku selamanya untuk **1 komputer**. Harga bisa berubah sewaktu-waktu.
 
 ## Cara Meningkatkan ke Pro
 
 1. Download dan install Workplace, lalu buka aplikasinya.
 2. Klik menu **Peningkatan Pro** di dalam aplikasi.
-3. Pindai QRIS **Rp99.000** yang tampil di layar Tingkatkan ke Pro.
+3. Pindai QRIS **Rp49.000** yang tampil di layar Tingkatkan ke Pro.
 4. Klik tombol **WhatsApp** atau **Telegram** di layar itu — template pesan dan ID perangkatmu sudah terisi otomatis, tinggal lengkapi nama dan lampirkan bukti pembayaran.
 5. Kamu menerima **kode aktivasi** yang terkunci ke PC kamu. Tempel kodenya di layar Tingkatkan ke Pro, klik **Aktifkan**, selesai.
 
@@ -66,7 +66,7 @@ Kontak penjual:
 ## Tanya jawab
 
 **Ini langganan?**
-Bukan. Sekali bayar Rp99.000, Pro selamanya di 1 komputer itu.
+Bukan. Sekali bayar Rp49.000, Pro selamanya di 1 komputer itu.
 
 **Gratisnya beneran gratis?**
 Iya. Tanpa kartu, tanpa batas waktu. Peningkatan hanya kalau kamu butuh fitur Pro.
