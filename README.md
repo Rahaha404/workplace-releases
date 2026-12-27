@@ -1,14 +1,14 @@
 # Workplace Desktop
 
-**Satu aplikasi Windows buat semua akunmu.** Muse, Claude, ChatGPT, Gemini, WhatsApp, Telegram, sosmed, Drive, sampai URL kustom — semua dalam satu jendela, tinggal klik buat pindah akun, sesi tetap login. Nggak perlu lagi login-logout atau buka banyak browser.
+**Semua akun, satu aplikasi.** WhatsApp, Telegram, Instagram, Facebook, TikTok, YouTube, toko online, AI, sampai situs apa pun — semua dalam satu jendela, tinggal klik buat pindah akun. Tiap akun masuk sendiri, sesi tetap login, nggak perlu keluar-masuk bergantian atau buka banyak browser.
 
-Menu utama berbentuk pil di bar atas — Akun, Tampilan Kotak, Ruang Tim, Pantau Token, Pengaturan — dan sidebar khusus daftar project/akunmu.
+Menu utama berbentuk pil di bar atas — Akun, Tampilan Kotak, Pantau Token, Pengaturan, Lainnya — dan sidebar khusus daftar akunmu. Fitur khusus Muse ada sebagai bonus di menu Lainnya.
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.74/Workplace-Desktop-1.26.74.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.80/Workplace-Desktop-1.26.80.exe)
 
-Versi terbaru: **v1.26.74** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.80** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -16,7 +16,7 @@ Versi terbaru: **v1.26.74** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.6.14 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.74/Workplace-Pemantauan-0.6.14.apk)
+### [Download Workplace HP 0.6.18 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.80/Workplace-Pemantauan-0.6.18.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
 
@@ -30,27 +30,28 @@ Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa ba
 
 | Fitur | Gratis | Pro |
 |---|---|---|
-| Akun di komputer | Maks 5 | Maks 30 |
-| Akun Muse di HP | Maks 5 | Maks 30 |
-| Tampilan Kotak | 1 sesi × 3 panel | Maks 8 sesi × 4 panel |
-| Ruang Tim + Ayo Kerja | — | ✅ |
-| Pantau Token + Kode Referral | — | ✅ |
-| Kirim Massal | — | ✅ |
-| Jaga Tetap Nyala | — | Maks 8 akun di komputer, maks 4 di HP |
-| Stok Konten & Daftar Keahlian | — | ✅ |
-| Brankas Kunci API | — | ✅ |
+| Slot akun | sampai 5 | sampai 30 |
+| Tampilan Kotak bersesi (1–4 tampilan sama lebar per sesi) | 1 sesi × 3 tampilan | maks 8 sesi × 4 tampilan |
+| Kategori akun | dasar | ✅ |
+| Semua jenis akun web (AI, sosmed, URL kustom) | ✅ | ✅ |
+| Login situs populer, sesi tiap akun terpisah | ✅ | ✅ |
+| Sinkron HP + pembaruan otomatis | ✅ | ✅ |
+| Bonus Muse: Pantau Token + Kode Referral | — | ✅ |
+| Bonus Muse: Tugas Akun Muse + Kirim Massal | — | ✅ |
+| Stok Konten + Daftar Skill | — | ✅ |
+| Brankas Kunci API (terenkripsi lokal) | — | ✅ |
 | Proksi per Akun + Periksa IP | — | ✅ |
-| Tema kustom, atur menu, jenis layanan kustom | — | ✅ |
-| Sinkron HP, Hangatkan/Dinginkan, pembaruan otomatis | ✅ | ✅ |
+| Tema kustom | — | ✅ |
+| Update otomatis | ✅ | ✅ |
 
 ## Harga Pro
 
-Harga normal ~~Rp249.000~~, **harga promo Rp49.000 sekali bayar, bukan langganan.** Pro berlaku selamanya untuk **1 komputer**. Harga bisa berubah sewaktu-waktu.
+Harga normal ~~Rp249.000~~, **Rp49.000 sekali bayar, bukan langganan.** Pro berlaku selamanya untuk **1 komputer**. Harga bisa berubah sewaktu-waktu.
 
 ## Cara Meningkatkan ke Pro
 
 1. Download dan install Workplace, lalu buka aplikasinya.
-2. Klik fitur bergembok Pro atau kartu **Paket Gratis** di dalam aplikasi.
+2. Klik menu **Peningkatan Pro** di dalam aplikasi.
 3. Pindai QRIS **Rp49.000** yang tampil di layar Tingkatkan ke Pro.
 4. Klik tombol **WhatsApp** atau **Telegram** di layar itu — template pesan dan ID perangkatmu sudah terisi otomatis, tinggal lengkapi nama dan lampirkan bukti pembayaran.
 5. Kamu menerima **kode aktivasi** yang terkunci ke PC kamu. Tempel kodenya di layar Tingkatkan ke Pro, klik **Aktifkan**, selesai.
@@ -62,7 +63,7 @@ Kontak penjual:
 ## Kebijakan lisensi
 
 - **1 lisensi = 1 komputer.** Kode aktivasi terkunci ke ID perangkat, tidak bisa dipakai di PC lain.
-- **Ganti komputer gratis 1 kali** (misalnya PC hilang atau rusak): install Workplace di PC baru, kirim template dari layar Tingkatkan ke Pro dengan jenis "Ganti komputer". Ganti komputer berikutnya adalah pembelian lisensi baru.
+- **Ganti komputer gratis 1 kali** (misalnya PC hilang atau rusak): install Workplace di PC baru, kirim template dari layar Peningkatan dengan jenis "Ganti komputer". Ganti komputer berikutnya adalah pembelian lisensi baru.
 - Akun dan login harus login ulang di PC baru, kecuali kamu punya file backup/sinkronisasi Workplace.
 
 ## Tanya jawab
