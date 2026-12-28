@@ -2,13 +2,13 @@
 
 **Semua akun, satu aplikasi.** WhatsApp, Telegram, Instagram, Facebook, TikTok, YouTube, toko online, AI, sampai situs apa pun — semua dalam satu jendela, tinggal klik buat pindah akun. Tiap akun masuk sendiri, sesi tetap login, nggak perlu keluar-masuk bergantian atau buka banyak browser.
 
-Menu utama berbentuk pil di bar atas — Akun, Tampilan Kotak, Kirim Massal, Pengaturan, Lainnya — dan sidebar khusus daftar akunmu. Token Muse ada sebagai bonus di menu Lainnya.
+Menu utama berbentuk pil di bar atas — Akun, Tampilan Kotak, Pengaturan, Lainnya — dan sidebar khusus daftar akunmu. Bonus khusus Muse (Pantau Token, Kirim Massal) ada di menu Lainnya.
 
 ## ⬇️ Download Gratis
 
-### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.82/Workplace-Desktop-1.26.82.exe)
+### [Download Workplace Desktop untuk Windows](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.87/Workplace-Desktop-1.26.87.exe)
 
-Versi terbaru: **v1.26.82** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
+Versi terbaru: **v1.26.87** · Gratis dipakai selamanya, tanpa kartu, tanpa batas waktu. Aplikasi mulai kosong — kamu sendiri yang isi akunnya dengan akun apa pun yang kamu mau.
 
 > Saat install mungkin muncul peringatan Windows SmartScreen. Klik **More info → Run anyway**. Itu karena installer belum memakai sertifikat berbayar, bukan karena aplikasinya berbahaya.
 
@@ -16,7 +16,7 @@ Versi terbaru: **v1.26.82** · Gratis dipakai selamanya, tanpa kartu, tanpa bata
 
 Workplace HP mandiri, tanpa pasangan komputer: tambah dan kelola akun Muse langsung di HP, buka akun dengan sesi terpisah per akun. Komputer tidak perlu menyala.
 
-### [Download Workplace HP 0.6.20 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.82/Workplace-Pemantauan-0.6.20.apk)
+### [Download Workplace HP 0.6.25 untuk Android](https://github.com/Rahaha404/workplace-releases/releases/download/v1.26.87/Workplace-Pemantauan-0.6.25.apk)
 
 Pasang berkas APK-nya; versi lama cukup dipasang menimpa, akun dan sesi masuk tetap aman. Saat memasang mungkin muncul peringatan Google Play Protect karena aplikasi dipasang dari luar Play Store — ketuk **Detail selengkapnya → Tetap pasang**.
 
@@ -37,7 +37,7 @@ Batas tambah akun baru di HP: Gratis sampai 5, Pro sampai 30, Developer tanpa ba
 | Login situs populer, sesi tiap akun terpisah | ✅ | ✅ |
 | Sinkron HP + pembaruan otomatis | ✅ | ✅ |
 | Bonus Muse: Pantau Token + Kode Referral | — | ✅ |
-| Bonus Muse: Kirim Massal | — | ✅ |
+| Bonus Muse: Kirim Massal (khusus akun Muse) | — | ✅ |
 | Brankas Kunci API (terenkripsi lokal) | — | ✅ |
 | Proksi per Akun + Periksa IP | — | ✅ |
 | Tema kustom | — | ✅ |
